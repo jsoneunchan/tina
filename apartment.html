@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tina — Apartment 001</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e8e5dd;color:#282923;font:14px/1.5 system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:28px}header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #a5a195;padding-bottom:14px}small,.label{font:11px/1.5 monospace;text-transform:uppercase;letter-spacing:.08em;color:#655e53}h1{font:normal 58px/1 Georgia,serif;margin:16px 0 5px}h2{font:normal 24px Georgia,serif;margin:0 0 14px}p{margin:5px 0}.layout{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(260px,1fr);gap:24px;margin-top:24px}.room{background:#d8d4c8;border:1px solid #a5a195;position:relative;overflow:hidden}.room svg{width:100%;display:block}.room-caption{border-top:1px solid #a5a195;padding:10px 14px;display:flex;justify-content:space-between;gap:12px}.stats{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #aaa69b;margin:20px 0}.stats div{padding:10px 5px}.stats strong{display:block;font:normal 26px Georgia}.panel{border-top:1px solid #a5a195;padding:16px 0}.event{border-bottom:1px solid #c8c3b7;padding:12px 0;overflow-wrap:anywhere}.event p{color:#59564f}.controls{display:flex;gap:8px;flex-wrap:wrap}button{font:inherit;background:transparent;border:1px solid #807a6f;padding:9px 13px;color:inherit;cursor:pointer}button:hover{background:#d5d1c4}button:disabled{opacity:.45;cursor:default}#actor{transition:transform 1.2s ease-in-out}#message{color:#925332}.muted{color:#706c62}.status{padding:6px 10px;border:1px solid #a5a195}#events{max-height:530px;overflow:auto}#intention{overflow-wrap:anywhere}@media(max-width:750px){main{padding:16px}.layout{grid-template-columns:1fr}h1{font-size:46px}.stats strong{font-size:22px}}@media(prefers-reduced-motion:reduce){#actor{transition:none}}
+</style></head><body><main>
+<header><small>The Second Perspective / 002</small><span class="status" id="mode">Connecting</span></header>
+<div class="layout"><div><small>New York City · Fictional apartment</small><h1>Tina.</h1><p id="activity">Connecting to the local simulation.</p>
+<div class="room" style="margin-top:20px"><svg viewBox="0 0 640 490" role="img" aria-label="Diagram of Tina's apartment with an animated provisional geometric character">
+<defs><pattern id="floor" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 0H20V20" fill="none" stroke="#b8aa91" opacity=".35"/></pattern></defs>
+<path d="M85 70H555V420H85Z" fill="#c7b89d" stroke="#6d6657" stroke-width="3"/><path d="M85 70H555V420H85Z" fill="url(#floor)"/>
+<path d="M85 70V33H555V70M85 70H48V420H85" fill="#f1eee4" stroke="#80796c" stroke-width="2"/>
+<!-- window and skyline -->
+<path d="M250 36H390V69H250Z" fill="#a4b4b7" stroke="#6d797b"/><path d="M260 68V53H273V58H283V43H298V68M308 68V49H330V57H342V39H355V68M364 68V54H380V68" fill="#707e82"/><path d="M320 36V69" stroke="#e6e1d6" stroke-width="3"/>
+<!-- bed -->
+<rect x="107" y="92" width="116" height="153" rx="3" fill="#b1b8a5" stroke="#777c6e" stroke-width="2"/><rect x="116" y="101" width="98" height="35" rx="4" fill="#f0eade"/><path d="M110 145H220V239H110Z" fill="#8f9e8a"/><path d="M119 155H210M119 164H210" stroke="#c3c9b7"/>
+<!-- kitchen -->
+<path d="M446 90H534V236H496V129H446Z" fill="#d7d6ca" stroke="#888579" stroke-width="2"/><rect x="501" y="146" width="26" height="37" rx="3" fill="#b1b2aa" stroke="#8d8d81"/><circle cx="514" cy="204" r="9" fill="#666960"/><circle cx="514" cy="222" r="7" fill="#666960"/>
+<!-- bookshelf -->
+<rect x="107" y="282" width="44" height="107" fill="#8e735a" stroke="#695a49"/><path d="M114 300H144M114 327H144M114 354H144M114 381H144" stroke="#d9bda1" stroke-width="10"/><path d="M121 295V305M135 322V332M125 349V359M139 376V386" stroke="#6b8176" stroke-width="5"/>
+<!-- desk and computer -->
+<rect x="428" y="318" width="104" height="70" rx="2" fill="#a88e73" stroke="#73624e"/><rect x="468" y="326" width="51" height="23" rx="2" fill="#414842"/><rect x="472" y="329" width="43" height="15" fill="#a9b5a4"/><path d="M478 356H513" stroke="#534d43" stroke-width="5"/><path d="M439 344H459V371H439Z" fill="#e8e0cf" stroke="#9c8d76"/><path d="M443 351H455M443 356H455M443 361H455" stroke="#b3a58d"/>
+<!-- chair and rug -->
+<rect x="233" y="220" width="145" height="143" rx="3" fill="#aa806e" opacity=".8"/><rect x="244" y="231" width="123" height="121" fill="none" stroke="#dfc1a4" stroke-width="2"/><rect x="260" y="248" width="62" height="56" rx="8" fill="#e3cda8" stroke="#947a60"/><path d="M260 253V294H271V258H312V294H322V253" fill="#b79976"/><ellipse cx="348" cy="314" rx="23" ry="17" fill="#9e7755" stroke="#6d5b4b"/>
+<!-- labels -->
+<g font-family="monospace" font-size="10" fill="#544f45"><text x="116" y="260">BED</text><text x="287" y="84">WINDOW</text><text x="453" y="250">KITCHEN</text><text x="102" y="405">BOOKSHELF</text><text x="438" y="405">DESK / COMPUTER</text><text x="267" y="322">CHAIR</text></g>
+<!-- provisional body -->
+<g id="actor" transform="translate(170 170)"><ellipse cx="0" cy="13" rx="16" ry="5" fill="#383a2d" opacity=".25"/><circle r="13" fill="#e7dbac" stroke="#363d35" stroke-width="2"/><circle cx="-4" cy="-2" r="1.5" fill="#363d35"/><circle cx="4" cy="-2" r="1.5" fill="#363d35"/></g>
+</svg><div class="room-caption"><small>Apartment 001 · Provisional form</small><small id="clock">—</small></div></div>
+<div class="stats"><div><small>Energy</small><strong id="energy">—</strong></div><div><small>Hunger</small><strong id="hunger">—</strong></div><div><small>Sim. cash</small><strong id="cash">—</strong></div><div><small>Day</small><strong id="day">—</strong></div></div>
+<div class="panel"><small>Local operator only</small><div class="controls"><button disabled data-c="resume">Resume</button><button disabled data-c="pause">Pause</button><button disabled data-c="stop">Terminate run</button></div><p id="message" role="status"></p><small id="usage"></small></div>
+<div class="panel"><h2>Creations</h2><div id="artifacts" class="muted">No records loaded.</div></div></div>
+<aside><div class="panel"><small>Stated intention</small><p id="intention">—</p></div><div class="panel"><h2>Interests</h2><div id="interests" class="muted">No records loaded.</div></div><div class="panel"><h2>Recorded existence</h2><div id="events" class="muted">No records loaded.</div></div></aside></div>
+</main><script>
+const $=id=>document.getElementById(id),token='__OPERATOR_TOKEN__';
+const positions={bed:[170,175],kitchen:[480,180],window:[320,106],bookshelf:[174,335],desk:[441,302],computer:[500,302],chair:[290,275]};
+function el(tag,t){const e=document.createElement(tag);e.textContent=t;return e}
+function record(title,body,meta){const d=el('div','');d.className='event';d.append(el('small',meta),el('strong',title),el('p',body));return d}
+function list(id,nodes,empty){$(id).replaceChildren(...(nodes.length?nodes:[el('p',empty)]))}
+let pending=false,lastKey='';
+async function refresh(){if(pending)return;pending=true;try{
+const r=await fetch('/state',{cache:'no-store'});if(!r.ok)throw Error('state');const s=await r.json();
+$('mode').textContent=s.mode+' / '+(s.stopped?'Terminated':s.paused?'Paused':s.busy?'Deciding':'Active');
+$('activity').textContent=(s.action?'Last recorded action: '+s.action:'No action recorded yet.')+' · '+s.object;
+$('clock').textContent=s.time+' · '+s.speed+'×';$('day').textContent=s.day;$('energy').textContent=s.energy;$('hunger').textContent=s.hunger;$('cash').textContent='$'+s.cash;$('intention').textContent=s.intention||'No stated intention.';
+$('usage').textContent='API attempts '+s.calls+'/'+s.max_calls+' · reported tokens '+s.input_tokens+' in / '+s.output_tokens+' out';
+const pos=positions[s.object]||positions.bed;$('actor').style.transform='translate('+pos[0]+'px,'+pos[1]+'px)';
+document.querySelector('[data-c=resume]').disabled=s.stopped||!s.paused;document.querySelector('[data-c=pause]').disabled=s.paused;document.querySelector('[data-c=stop]').disabled=s.stopped;
+const key=JSON.stringify([s.recent,s.interests,s.artifacts]);if(key!==lastKey){lastKey=key;
+list('events',s.recent.slice().reverse().map(e=>record(e.action,e.outcome+' '+e.text,'Day '+e.day+' / '+e.time+' / '+e.mode)),'No activity yet.');
+list('interests',Object.entries(s.interests).map(([k,v])=>record(k,v.mentions+' mentions across '+v.days.length+' days','Self-reported topic')),'No recorded interests.');
+list('artifacts',s.artifacts.map(a=>record(a.title,a.body,'Local draft / '+a.ts)),'No drafts yet.');}
+}catch(e){$('mode').textContent='Disconnected';$('message').textContent='Unable to read local state.';document.querySelectorAll('[data-c]').forEach(b=>b.disabled=true)}finally{pending=false}}
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=async()=>{if(b.dataset.c==='stop'&&!confirm('Permanently terminate this database run?'))return;try{const r=await fetch('/command',{method:'POST',headers:{'Content-Type':'application/json','X-Tina-Operator':token},body:JSON.stringify({command:b.dataset.c})});const s=await r.json();$('message').textContent=s.ok?'Operator command recorded.':'Command rejected.';refresh()}catch(e){$('message').textContent='Local server unavailable.'}});
+refresh();setInterval(refresh,1000);
+</script></body></html>
